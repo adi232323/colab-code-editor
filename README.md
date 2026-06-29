@@ -16,3 +16,6 @@ A containerized, multi-user real-time collaborative development workspace featur
 * **Infrastructure:** Docker, Docker Compose, Redis (Alpine)
 
 ## 📦 System Architecture Diagram
+## 🖥️ Live Preview
+
+![Colab Editor Interface](assets/colab_editor_1.png)
